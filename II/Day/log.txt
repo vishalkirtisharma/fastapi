@@ -1,0 +1,1 @@
+templates read for product id 10:  
